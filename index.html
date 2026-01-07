@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JB Solutions LLC | General Contractor & Remodeling</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#f97316',
+            darkbg: '#0b1220',
+            card: '#111827'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-darkbg text-gray-200">
+
+<!-- NAVBAR -->
+<header class="sticky top-0 z-50 bg-darkbg/90 backdrop-blur border-b border-gray-800">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-bold text-primary">JB Solutions LLC</h1>
+    <nav class="space-x-6 hidden md:block">
+      <a href="#services" class="hover:text-primary">Services</a>
+      <a href="#gallery" class="hover:text-primary">Work</a>
+      <a href="#reviews" class="hover:text-primary">Reviews</a>
+      <a href="#contact" class="hover:text-primary">Request a Bid</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative py-28 bg-cover bg-center"
+  style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e');">
+  <div class="absolute inset-0 bg-black/70"></div>
+
+  <div class="relative max-w-5xl mx-auto text-center px-6" data-aos="fade-up">
+    <h2 class="text-4xl md:text-6xl font-bold mb-6">
+      Trusted Local Contractor for Construction & Remodeling
+    </h2>
+    <p class="text-gray-300 text-lg mb-8">
+      Professional construction, remodeling, property maintenance, and seasonal services — done right.
+    </p>
+    <a href="#contact"
+       class="inline-block bg-primary text-black px-10 py-4 rounded-xl font-semibold hover:opacity-90">
+      Request a Bid
+    </a>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="py-24">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-primary text-center mb-16" data-aos="fade-up">
+      Here’s Why Our Clients Keep Coming Back
+    </h3>
+
+    <div class="grid md:grid-cols-4 gap-8">
+      <div class="bg-card p-6 rounded-2xl shadow-lg" data-aos="fade-up">
+        <h4 class="text-xl font-semibold mb-3">Clear Bids</h4>
+        <p class="text-gray-400 text-sm">
+          Detailed, transparent bids so you know exactly what to expect before work begins.
+        </p>
+      </div>
+
+      <div class="bg-card p-6 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+        <h4 class="text-xl font-semibold mb-3">Quality Work</h4>
+        <p class="text-gray-400 text-sm">
+          Investment-quality craftsmanship built to last, backed by professional standards.
+        </p>
+      </div>
+
+      <div class="bg-card p-6 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+        <h4 class="text-xl font-semibold mb-3">Clean Jobsites</h4>
+        <p class="text-gray-400 text-sm">
+          Organized, safe, and respectful job sites — we clean up when the job is done.
+        </p>
+      </div>
+
+      <div class="bg-card p-6 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="300">
+        <h4 class="text-xl font-semibold mb-3">Built for You</h4>
+        <p class="text-gray-400 text-sm">
+          Projects planned around your goals, timeline, and budget.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-24 bg-slate-900">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center text-primary mb-16" data-aos="fade-up">
+      Contractor Services
+    </h3>
+
+    <div class="grid md:grid-cols-3 gap-10">
+      <div class="bg-card p-8 rounded-2xl shadow-lg" data-aos="fade-up">
+        <h4 class="text-xl font-semibold mb-4">Construction & Remodeling</h4>
+        <ul class="space-y-2 text-gray-400">
+          <li>• Structural Framing</li>
+          <li>• Bathroom Installations & Remodels</li>
+          <li>• Kitchen Updates & Installations</li>
+          <li>• Deck Building, Repairs & Staining</li>
+          <li>• Roofing Services</li>
+          <li>• Interior & Exterior Painting</li>
+          <li>• Drywall, Trim & Finish Work</li>
+        </ul>
+      </div>
+
+      <div class="bg-card p-8 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="150">
+        <h4 class="text-xl font-semibold mb-4">Property Maintenance</h4>
+        <ul class="space-y-2 text-gray-400">
+          <li>• Lawn Care & Property Upkeep</li>
+          <li>• Full Property Clean Outs</li>
+          <li>• Garage & Basement Clean Outs</li>
+          <li>• Rental Turnover & Prep</li>
+        </ul>
+      </div>
+
+      <div class="bg-card p-8 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="300">
+        <h4 class="text-xl font-semibold mb-4">Seasonal Services</h4>
+        <ul class="space-y-2 text-gray-400">
+          <li>• Snow Shoveling</li>
+          <li>• Snow Removal</li>
+          <li>• Emergency & Short-Notice Service</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="py-24">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-primary text-center mb-14" data-aos="fade-up">
+      Recent Projects
+    </h3>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <img src="https://images.unsplash.com/photo-1590725121839-892b458a74fe" class="rounded-xl hover:scale-105 transition" data-aos="zoom-in"/>
+      <img src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0" class="rounded-xl hover:scale-105 transition" data-aos="zoom-in"/>
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" class="rounded-xl hover:scale-105 transition" data-aos="zoom-in"/>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="py-24 bg-slate-900">
+  <div class="max-w-6xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-primary text-center mb-16" data-aos="fade-up">
+      Client Reviews
+    </h3>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-card p-6 rounded-xl" data-aos="fade-up">
+        ⭐⭐⭐⭐⭐
+        <p class="mt-3 text-gray-400">
+          “Great communication and solid work. Our bathroom remodel came out perfect.”
+        </p>
+        <p class="mt-2 text-sm text-gray-500">– Homeowner</p>
+      </div>
+
+      <div class="bg-card p-6 rounded-xl" data-aos="fade-up" data-aos-delay="150">
+        ⭐⭐⭐⭐⭐
+        <p class="mt-3 text-gray-400">
+          “Clear bid, fair pricing, and finished on schedule.”
+        </p>
+        <p class="mt-2 text-sm text-gray-500">– Property Owner</p>
+      </div>
+
+      <div class="bg-card p-6 rounded-xl" data-aos="fade-up" data-aos-delay="300">
+        ⭐⭐⭐⭐⭐
+        <p class="mt-3 text-gray-400">
+          “Reliable contractor. Clean worksite and professional crew.”
+        </p>
+        <p class="mt-2 text-sm text-gray-500">– Local Client</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24">
+  <div class="max-w-4xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-primary text-center mb-10" data-aos="fade-up">
+      Request a Bid
+    </h3>
+
+    <div class="grid md:grid-cols-2 gap-10">
+      <div data-aos="fade-right">
+        <p class="mb-4 text-gray-400">Business Email</p>
+        <p class="text-xl font-semibold text-primary">jbsolutiions280@gmail.com</p>
+        <p class="mt-6 text-gray-400">
+          Residential & Commercial Projects • Fully Insured Contractor
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-gray-800 text-center py-6 text-gray-500">
+  © 2026 JB Solutions LLC • General Contractor
+</footer>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ once: true, duration: 900 });
+</script>
+
+</body>
+</html>
